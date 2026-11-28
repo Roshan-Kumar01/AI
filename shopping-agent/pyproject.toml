@@ -1,0 +1,14 @@
+[project]
+name = "shopping-agent"
+version = "0.1.0"
+description = "A conversational shopping assistant prototype"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=0.3.27",
+    "langchain-groq>=0.3.8",
+    "python-dotenv>=1.1.0",
+    "streamlit>=1.45.0",
+]
+
+[tool.uv]
+package = false

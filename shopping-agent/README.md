@@ -1,5 +1,7 @@
 # ShopMate AI Shopping Agent
 
+**Live app:** [Open ShopMate](https://roshan-shopping-agent.streamlit.app/)
+
 A Streamlit shopping chat prototype powered by LangChain and Groq's `openai/gpt-oss-120b`. The local SQLite catalog is seeded on first run. Product recommendations use live SQL filters and review averages; an order is created only when the user explicitly asks to buy an unambiguous catalog item. Orders are inserted into the `orders` table.
 
 ## Run it
